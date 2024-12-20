@@ -52,10 +52,10 @@ on Workload Characterization (IISWC), November 2014.
 
 If you use figures plotted using AerialVision in your publications, please cite:
 
-Aaron Ariel, Wilson W. L. Fung, Andrew Turner, Tor M. Aamodt, Visualizing
-Complex Dynamics in Many-Core Accelerator Architectures, In Proceedings of the
-IEEE International Symposium on Performance Analysis of Systems and Software
-(ISPASS), pp. 164-174, White Plains, NY, March 28-30, 2010.
+> Aaron Ariel, Wilson W. L. Fung, Andrew Turner, Tor M. Aamodt, Visualizing
+> Complex Dynamics in Many-Core Accelerator Architectures, In Proceedings of the
+> IEEE International Symposium on Performance Analysis of Systems and Software
+> (ISPASS), pp. 164-174, White Plains, NY, March 28-30, 2010.
 
 This file contains instructions on installing, building and running GPGPU-Sim.
 Detailed documentation on what GPGPU-Sim models, how to configure it, and a
@@ -366,8 +366,8 @@ STOP. BACK UP YOUR CHANGES BEFORE PROCEEDING. YOU HAVE BEEN WARNED. TWICE.
 To update GPGPU-Sim you need git to be installed on your system. Below we
 assume that you ran the following command to get the source code of GPGPU-Sim:
 
-```
-  git clone git://dev.ece.ubc.ca/gpgpu-sim
+```bash
+  git clone https://code.stanford.edu/peli/gpgpu-sim.git
 ```
 
 Since running the above command you have made local changes and we have
@@ -435,7 +435,7 @@ Credits: Tor M Aamodt
 
 To debug failing GPGPU-Sim regression tests you need to run them locally.  The fastest way to do this, assuming you are working with GPGPU-Sim versions more recent than the GPGPU-Sim dev branch circa March 28, 2018 (commit hash 2221d208a745a098a60b0d24c05007e92aaba092), is to install Docker.  The instructions below were tested with Docker CE version 18.03 on Ubuntu and Mac OS.  Docker will enable you to run the same set of regressions used by GPGPU-Sim when submitting a pull request to https://github.com/gpgpu-sim/gpgpu-sim_distribution and also allow you to log in and launch GPGPU-Sim in gdb so you can inspect failures.  
 
-1. Install Docker.  On Ubuntu 14.2.04 and 16.04 the following instructions work:  https://docs.docker.com/install/linux/docker-ce/ubuntu/#uninstall-old-versions 
+1. Install Docker.  On Ubuntu 14.04 and 16.04 the following instructions work:  https://docs.docker.com/install/linux/docker-ce/ubuntu/#uninstall-old-versions 
 
 2. Clone GPGPU-Sim from your fork of GPGPU-Sim. For example:
 
