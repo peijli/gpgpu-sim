@@ -256,6 +256,9 @@ AerialVision dependencies:
 sudo apt-get install python-pmw python-ply python-numpy libpng12-dev python-matplotlib
 ```
 
+> [!note]
+> **Inside GainSight**, AerialVision's Python dependencies (Pmw, PLY, NumPy, Matplotlib) are part of the uv environment in [GainSight's `pyproject.toml`](https://github.com/peijli/gainsight/blob/master/pyproject.toml): run `uv sync` in the GainSight repository root instead of installing the `python-*` packages above (see the [installation guide](https://github.com/peijli/gainsight/wiki/Installation#7-install-python-dependencies)). The Python builds that uv downloads include Tk, which AerialVision's GUI needs.
+
 CUDA SDK dependencies:
 
 ```bash
